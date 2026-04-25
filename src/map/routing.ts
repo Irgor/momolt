@@ -1,5 +1,7 @@
 import type { LatLngExpression } from 'leaflet'
 
+export const DEFAULT_ROUTING_BASE_URL = 'https://router.project-osrm.org'
+
 export interface RouteSummary {
   distanceMeters: number
   durationSeconds: number
@@ -26,7 +28,7 @@ export async function fetchRoute(
   to: { lat: number; lon: number },
   signal?: AbortSignal,
 ): Promise<RouteSummary> {
-  const url = `${import.meta.env.VITE_ROUTING_BASE_URL ?? 'https://router.project-osrm.org'}/route/v1/bike/${from.lon},${from.lat};${to.lon},${to.lat}?overview=full&geometries=geojson`
+  const url = `${DEFAULT_ROUTING_BASE_URL}/route/v1/bike/${from.lon},${from.lat};${to.lon},${to.lat}?overview=full&geometries=geojson`
 
   const response = await fetch(url, { signal })
   if (!response.ok) {
