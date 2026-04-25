@@ -1,0 +1,26 @@
+:root {
+  font-family: Inter, 'SF Pro Text', Roboto, system-ui, sans-serif;
+  color: #ecfff4;
+  background: #07130d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(34, 197, 94, 0.14),
+      transparent 40%
+    ),
+    #07130d;
+}
